@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Oracle Unified Directory (OUD)](https://oracle.com)**  
-
-  All-in-one enterprise directory solution combining high-scalability LDAPv3 storage, directory proxy, virtual directory, and multi-master replication for mission-critical Oracle and enterprise workloads.
-
-
-
-- **[Microsoft Active Directory & Entra Domain Services](https://microsoft.com)**  
-
-  Ubiquitous enterprise directory infrastructure uniting on-premises Active Directory Domain Services (AD DS) with cloud-managed Entra ID and managed LDAP/Kerberos domain controllers.
-
-
-
-- **[Okta Universal Directory & LDAP Interface](https://okta.com)**  
-
-  Cloud-native user store and cloud-hosted LDAP-as-a-Service enabling legacy LDAP applications, VPNs, and Linux servers to authenticate directly against Okta identities and MFA policies.
-
-
-
-- **[JumpCloud Open Directory Platform](https://jumpcloud.com)**  
-
-  Cloud directory service offering hosted LDAPv3, RADIUS, SSO, and cross-platform device management (Windows, macOS, Linux) without requiring on-premises domain controllers.
-
-
-
-- **[PingDirectory (Ping Identity)](https://pingidentity.com)**  
-
-  High-performance, cloud-ready enterprise LDAP directory engineered to store hundreds of millions of user profiles with sub-millisecond reads, fine-grained access controls, and multi-region sync.
-
-
-
-- **[Red Hat Identity Management (Enterprise FreeIPA)](https://redhat.com)**  
-
-  Commercial enterprise support and hardened distribution of FreeIPA delivering integrated LDAP, Kerberos, DNS, PKI Certificate Authority, and Active Directory trust for Red Hat Enterprise Linux fleets.
-
-
-
-- **[Symas OpenLDAP Enterprise](https://symas.com)**  
-
-  Enterprise-supported distribution of OpenLDAP with LMDB storage optimization, zero-downtime replication, security hardening, and 24/7 production SLA support.
-
-
-
-- **[Google Cloud Identity (Secure LDAP Service)](https://google.com)**  
-
-  Cloud-hosted identity platform featuring a Secure LDAP (LDAPS) interface so Google Workspace and Cloud Identity users can authenticate into traditional LDAP-dependent apps and infrastructure.
-
-
-
-- **[Foxpass (by Splashtop)](https://foxpass.com)**  
-
-  Cloud-hosted LDAP and RADIUS server built for engineering teams to manage SSH keys, Wi-Fi 802.1X, VPN logins, and server access synced from Google Workspace, Okta, or Entra ID.
-
-
-
-- **[OneLogin Cloud Directory & Virtual LDAP](https://oneidentity.com)**  
-
-  Unified cloud directory and virtual LDAP service bridging Active Directory, HRIS sources, and cloud identity providers into legacy on-premises applications.
+| Product | Description | Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Oracle Unified Directory (OUD)](https://oracle.com)** | All-in-one enterprise directory solution combining high-scalability LDAPv3 storage, directory proxy, virtual directory, and multi-master replication for mission-critical Oracle and enterprise workloads. | Licensed via Oracle Processor or Named User Plus (NUP) metrics (bundled in Oracle Directory Services Plus; requires Oracle Sales quote) | 30-day evaluation license for on-prem PoC download; or $300 OCI Free Trial credits for 30 days (no Always Free OUD PaaS) |
+| **[Microsoft Active Directory & Entra Domain Services](https://microsoft.com)** | Ubiquitous enterprise directory infrastructure uniting on-premises Active Directory Domain Services (AD DS) with cloud-managed Entra ID and managed LDAP/Kerberos domain controllers. | Standard SKU starts at ~$100+/month (hourly-metered, up to 25,000 objects & 3,000 auth/hr; scales to Enterprise and Premium SKUs) | No free tier; Azure Free Account provides $200 credit for 30 days (hourly billing rapidly consumes credits) |
+| **[Okta Universal Directory & LDAP Interface](https://okta.com)** | Cloud-native user store and cloud-hosted LDAP-as-a-Service enabling legacy LDAP applications, VPNs, and Linux servers to authenticate directly against Okta identities and MFA policies. | Starter Suite starts at $6/user/month (billed annually, $1,500/year minimum contract; standalone UD add-on ~$1–$2/user/month) | 30-day free trial (full Workforce Identity platform access; no credit card required) |
+| **[JumpCloud Open Directory Platform](https://jumpcloud.com)** | Cloud directory service offering hosted LDAPv3, RADIUS, SSO, and cross-platform device management (Windows, macOS, Linux) without requiring on-premises domain controllers. | Standalone modules start at $3/user/month billed annually ($4/month); Device Management starts at $9/user/month; SSO & MFA at $11/user/month | 30-day free trial for new accounts (no permanent free tier for new sign-ups; legacy accounts pre-Feb 2024 grandfathered up to 10 users & 10 devices) |
+| **[PingDirectory (Ping Identity)](https://pingidentity.com)** | High-performance, cloud-ready enterprise LDAP directory engineered to store hundreds of millions of user profiles with sub-millisecond reads, fine-grained access controls, and multi-region sync. | Enterprise bundles start at ~$35,000–$50,000+/year (PingOne cloud SaaS starts at ~$0.80–$3.00+/user/month; PingDirectory requires custom quote) | Guided platform free trial / developer evaluation available upon request via Ping Identity |
+| **[Red Hat Identity Management (Enterprise FreeIPA)](https://redhat.com)** | Commercial enterprise support and hardened distribution of FreeIPA delivering integrated LDAP, Kerberos, DNS, PKI Certificate Authority, and Active Directory trust for Red Hat Enterprise Linux fleets. | Included with RHEL; Standard Production subscription starts at $349/year per system (Premium 24x7 starts at $1,299+/year) | 60-day self-supported RHEL evaluation trial; or free 1-year Red Hat Developer Subscription ($0/year for individual/dev use) |
+| **[Symas OpenLDAP Enterprise](https://symas.com)** | Enterprise-supported distribution of OpenLDAP with LMDB storage optimization, zero-downtime replication, security hardening, and 24/7 production SLA support. | Bronze Support starts at $1,000/instance/year; Gold Support starts at $6,000/instance/year (business hours) or $9,000/instance/year (24x7x365) | Core OpenLDAP software is $0 (open-source, unlimited use); no separate free trial for commercial SLA support |
+| **[Google Cloud Identity (Secure LDAP Service)](https://google.com)** | Cloud-hosted identity platform featuring a Secure LDAP (LDAPS) interface so Google Workspace and Cloud Identity users can authenticate into traditional LDAP-dependent apps and infrastructure. | Cloud Identity Premium starts at $6.00/user/month (annual plan) or $7.20/user/month (flexible plan) | Cloud Identity Free includes up to 50 user licenses (increasable via support), but Secure LDAP requires Cloud Identity Premium |
+| **[Foxpass (by Splashtop)](https://foxpass.com)** | Cloud-hosted LDAP and RADIUS server built for engineering teams to manage SSH keys, Wi-Fi 802.1X, VPN logins, and server access synced from Google Workspace, Okta, or Entra ID. | Standard & Advanced tiers (Cloud LDAP / Cloud PKI) priced per team/endpoints (~few thousand dollars/year for SMBs; requires Splashtop quote) | 30-day free trial with full access to Wi-Fi and server access control (no credit card required) |
+| **[OneLogin Cloud Directory & Virtual LDAP](https://oneidentity.com)** | Unified cloud directory and virtual LDAP service bridging Active Directory, HRIS sources, and cloud identity providers into legacy on-premises applications. | Basic tier starts at $3.00/user/month; Essentials at $6.00/user/month; Business at $10.00/user/month | 30-day free trial for the OneLogin platform |
 
 
 
