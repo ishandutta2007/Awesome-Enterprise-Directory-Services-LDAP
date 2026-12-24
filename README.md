@@ -58,40 +58,40 @@ This repository tracks notable **SaaS/commercial platforms** and **open-source G
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
+- **[Authentik (`goauthentik/authentik`)](https://github.com/goauthentik/authentik)** [![GitHub_Stars](https://img.shields.io/github/stars/goauthentik/authentik?style=social&color=white)](https://github.com/goauthentik/authentik/stargazers)  
   Open-source Identity Provider (IdP) with built-in LDAP outpost support, SAML, OIDC, SCIM provisioning, and flexible authentication flows for self-hosted and enterprise environments.
 
-- **[LLDAP (`lldap/lldap` - Light LDAP)](https://github.com/lldap/lldap)** [![GitHub stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
+- **[LLDAP (`lldap/lldap` - Light LDAP)](https://github.com/lldap/lldap)** [![GitHub_Stars](https://img.shields.io/github/stars/lldap/lldap?style=social&color=white)](https://github.com/lldap/lldap/stargazers)  
   Modern, lightweight, opinionated open-source LDAP authentication server written in Rust with a clean web UI—purpose-built for self-hosted apps (Nextcloud, Jellyfin, Authelia, Authentik) without complex schema overhead.
 
-- **[Kanidm (`kanidm/kanidm`)](https://github.com/kanidm/kanidm)** [![GitHub stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
+- **[Kanidm (`kanidm/kanidm`)](https://github.com/kanidm/kanidm)** [![GitHub_Stars](https://img.shields.io/github/stars/kanidm/kanidm?style=social&color=white)](https://github.com/kanidm/kanidm/stargazers)  
   Security-hardened, modern identity management server written in Rust offering read-only LDAPv3 compatibility alongside OAuth2/OIDC, RADIUS, SSH key distribution, and hardware WebAuthn passkeys.
 
-- **[Docker OpenLDAP (`osixia/docker-openldap`)](https://github.com/osixia/docker-openldap)** [![GitHub stars](https://img.shields.io/github/stars/osixia/docker-openldap?style=social&color=white)](https://github.com/osixia/docker-openldap/stargazers)  
+- **[Docker OpenLDAP (`osixia/docker-openldap`)](https://github.com/osixia/docker-openldap)** [![GitHub_Stars](https://img.shields.io/github/stars/osixia/docker-openldap?style=social&color=white)](https://github.com/osixia/docker-openldap/stargazers)  
   Popular containerized OpenLDAP image with TLS/LDAPS automation, multi-master replication support, and environment-variable-driven bootstrapping for Kubernetes and Docker deployments.
 
-- **[GLAuth (`glauth/glauth`)](https://github.com/glauth/glauth)** [![GitHub stars](https://img.shields.io/github/stars/glauth/glauth?style=social&color=white)](https://github.com/glauth/glauth/stargazers)  
+- **[GLAuth (`glauth/glauth`)](https://github.com/glauth/glauth)** [![GitHub_Stars](https://img.shields.io/github/stars/glauth/glauth?style=social&color=white)](https://github.com/glauth/glauth/stargazers)  
   Lightweight, zero-dependency LDAP authentication server written in Go, supporting TOML/SQLite/PostgreSQL backends and pluggable handlers for DevOps and homelab environments.
 
-- **[FreeIPA (`freeipa/freeipa`)](https://github.com/freeipa/freeipa)** [![GitHub stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
+- **[FreeIPA (`freeipa/freeipa`)](https://github.com/freeipa/freeipa)** [![GitHub_Stars](https://img.shields.io/github/stars/freeipa/freeipa?style=social&color=white)](https://github.com/freeipa/freeipa/stargazers)  
   Comprehensive open-source integrated identity and authentication suite combining 389 Directory Server (LDAP), MIT Kerberos KDC, Dogtag PKI CA, BIND DNS, and HBAC/sudo policies for Linux/Unix networks.
 
-- **[Samba Active Directory Domain Controller (`samba-team/samba`)](https://github.com/samba-team/samba)** [![GitHub stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
+- **[Samba Active Directory Domain Controller (`samba-team/samba`)](https://github.com/samba-team/samba)** [![GitHub_Stars](https://img.shields.io/github/stars/samba-team/samba?style=social&color=white)](https://github.com/samba-team/samba/stargazers)  
   Industry-standard open-source re-implementation of SMB/CIFS and Active Directory Domain Services providing full LDAP, Kerberos, Group Policy (GPO), and Windows domain join compatibility.
 
-- **[phpLDAPadmin (`leenooks/phpLDAPadmin`)](https://github.com/leenooks/phpLDAPadmin)** [![GitHub stars](https://img.shields.io/github/stars/leenooks/phpLDAPadmin?style=social&color=white)](https://github.com/leenooks/phpLDAPadmin/stargazers)  
+- **[phpLDAPadmin (`leenooks/phpLDAPadmin`)](https://github.com/leenooks/phpLDAPadmin)** [![GitHub_Stars](https://img.shields.io/github/stars/leenooks/phpLDAPadmin?style=social&color=white)](https://github.com/leenooks/phpLDAPadmin/stargazers)  
   Classic web-based LDAP administration console enabling sysadmins to browse directory trees, manage users/groups, edit attributes, and import/export LDIF files from any browser.
 
-- **[OpenLDAP (`openldap/openldap`)](https://github.com/openldap/openldap)** [![GitHub stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
+- **[OpenLDAP (`openldap/openldap`)](https://github.com/openldap/openldap)** [![GitHub_Stars](https://img.shields.io/github/stars/openldap/openldap?style=social&color=white)](https://github.com/openldap/openldap/stargazers)  
   Flagship, ultra-fast open-source implementation of the Lightweight Directory Access Protocol (LDAPv3) backed by the Lightning Memory-Mapped Database (LMDB) and multi-provider replication (`syncrepl`).
 
-- **[LDAP Account Manager (`LDAPAccountManager/lam`)](https://github.com/LDAPAccountManager/lam)** [![GitHub stars](https://img.shields.io/github/stars/LDAPAccountManager/lam?style=social&color=white)](https://github.com/LDAPAccountManager/lam/stargazers)  
+- **[LDAP Account Manager (`LDAPAccountManager/lam`)](https://github.com/LDAPAccountManager/lam)** [![GitHub_Stars](https://img.shields.io/github/stars/LDAPAccountManager/lam?style=social&color=white)](https://github.com/LDAPAccountManager/lam/stargazers)  
   Feature-rich web frontend for managing Unix, Samba, Kolab, and Asterisk entries stored in an LDAP directory, complete with PDF export, bulk CSV upload, and self-service password reset.
 
-- **[389 Directory Server (`389ds/389-ds-base`)](https://github.com/389ds/389-ds-base)** [![GitHub stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
+- **[389 Directory Server (`389ds/389-ds-base`)](https://github.com/389ds/389-ds-base)** [![GitHub_Stars](https://img.shields.io/github/stars/389ds/389-ds-base?style=social&color=white)](https://github.com/389ds/389-ds-base/stargazers)  
   Enterprise-grade, high-concurrency open-source LDAPv3 server developed by Fedora/Red Hat featuring multi-supplier replication, online schema updates, dynamic plugins, and a modern Cockpit web UI.
 
-- **[Apache Directory Server (`apache/directory-server`)](https://github.com/apache/directory-server)** [![GitHub stars](https://img.shields.io/github/stars/apache/directory-server?style=social&color=white)](https://github.com/apache/directory-server/stargazers)  
+- **[Apache Directory Server (`apache/directory-server`)](https://github.com/apache/directory-server)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/directory-server?style=social&color=white)](https://github.com/apache/directory-server/stargazers)  
   Embeddable, extensible open-source LDAPv3 and Kerberos v5 server written in pure Java—widely used both in production and as an in-memory directory for automated integration testing.
 
 ---
