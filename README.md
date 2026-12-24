@@ -114,3 +114,14 @@ Contributions are welcome! Please open a Pull Request to add or update entries:
 ## ⚠️ Disclaimer
 
 All trademarks, product names, and company logos are the property of their respective owners. Pricing, revenue/valuation figures, and free tier limits are compiled from public sources and vendor documentation and are subject to change.
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome Enterprise Directory Services (LDAP)**! If you found this curated list helpful:
+
+- ⭐ **Star** this repository to help others discover it.
+- 🍴 **Fork** it to customize or contribute your own additions.
+- 📢 **Share** it with your team, IAM architects, and sysadmin communities.
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) to support ongoing maintenance and updates.
